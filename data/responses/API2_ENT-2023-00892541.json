@@ -1,0 +1,157 @@
+{
+  "entity": {
+    "id": "ENT-2024-00847361",
+    "reference_number": "REF-GB-20240315-00847361",
+    "created_at": "2024-03-15T09:23:41.000Z",
+    "status": "active",
+    "personal": {
+      "full_name": "Bartholomew Alistair Worthington-Smythe",
+      "date_of_birth": "1978-07-22",
+      "nationality": "British",
+      "contact": {
+        "email": "b.worthington-smythe@meridianfinancialgroup.co.uk",
+        "phone": "+44 7821 334 092",
+        "address": {
+          "street": "47 Kensington Palace Gardens",
+          "city": "London",
+          "postcode": "W8 4QP",
+          "country": "United Kingdom"
+        }
+      },
+      "family": {
+        "marital_status": "married",
+        "dependants_count": 3,
+        "dependants": [
+          {
+            "name": "Genevieve Sophia Worthington-Smythe",
+            "date_of_birth": "2005-03-14",
+            "relationship": "daughter"
+          },
+          {
+            "name": "Alistair Edmund Worthington-Smythe",
+            "date_of_birth": "2008-11-02",
+            "relationship": "son"
+          },
+          {
+            "name": "Cordelia Rose Worthington-Smythe",
+            "date_of_birth": "2012-06-19",
+            "relationship": "daughter"
+          }
+        ]
+      },
+      "employment": {
+        "employer_name": "Meridian Financial Group International Ltd",
+        "position": "Head of Institutional Risk and Compliance",
+        "start_date": "2015-09-01",
+        "employment_type": "permanent"
+      }
+    },
+    "financial": {
+      "credit_score": 812,
+      "risk_rating": "low",
+      "annual_income": 285000,
+      "currency": "GBP",
+      "accounts": [
+        {
+          "account_id": "ACC-00001-GB",
+          "type": "current",
+          "balance": 47823.50,
+          "opened_date": "2003-04-10",
+          "status": "active"
+        },
+        {
+          "account_id": "ACC-00004-GB",
+          "type": "savings",
+          "balance": 312450.00,
+          "opened_date": "2008-01-22",
+          "status": "active"
+        },
+        {
+          "account_id": "ACC-00009-GB",
+          "type": "investment",
+          "balance": 1250000.00,
+          "opened_date": "2015-11-05",
+          "status": "active"
+        },
+        {
+          "account_id": "ACC-00017-GB",
+          "type": "current",
+          "balance": 8200.75,
+          "opened_date": "2019-07-30",
+          "status": "dormant"
+        }
+      ],
+      "loans": [
+        {
+          "loan_id": "LN-2018-004421",
+          "type": "mortgage",
+          "amount": 1850000,
+          "start_date": "2018-06-01",
+          "end_date": "2043-06-01",
+          "status": "active"
+        }
+      ]
+    },
+    "insurance": {
+      "risk_profile": "standard",
+      "policies": [
+        {
+          "policy_id": "POL-2010-GB-00112",
+          "type": "life",
+          "start_date": "2010-03-01",
+          "end_date": "2040-03-01",
+          "premium": 320.00,
+          "status": "active",
+          "claims": []
+        },
+        {
+          "policy_id": "POL-2015-GB-00389",
+          "type": "income_protection",
+          "start_date": "2015-09-15",
+          "end_date": "2035-09-15",
+          "premium": 185.50,
+          "status": "active",
+          "claims": [
+            {
+              "claim_id": "CLM-2020-00741",
+              "date": "2020-04-12",
+              "amount": 4200.00,
+              "status": "settled"
+            }
+          ]
+        },
+        {
+          "policy_id": "POL-2018-GB-00654",
+          "type": "home",
+          "start_date": "2018-06-15",
+          "end_date": "2019-06-15",
+          "premium": 145.00,
+          "status": "expired",
+          "claims": []
+        },
+        {
+          "policy_id": "POL-2019-GB-00891",
+          "type": "home",
+          "start_date": "2019-06-15",
+          "end_date": "2025-06-15",
+          "premium": 162.00,
+          "status": "active",
+          "claims": [
+            {
+              "claim_id": "CLM-2021-01203",
+              "date": "2021-09-03",
+              "amount": 8750.00,
+              "status": "settled"
+            },
+            {
+              "claim_id": "CLM-2023-02891",
+              "date": "2023-11-17",
+              "amount": 1200.00,
+              "status": "rejected"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

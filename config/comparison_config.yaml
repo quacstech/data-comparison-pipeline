@@ -1,0 +1,19 @@
+exclusions:
+  - entity.created_at
+  - entity.reference_number
+
+value_maps:
+  entity.personal.family.marital_status:
+    - ["single", "unmarried"]
+    - ["married", "wed"]
+  entity.status:
+    - ["active", "enabled"]
+
+custom_rules:
+  entity.id:
+    rule: not_empty
+  entity.personal.contact.email:
+    rule: regex
+    pattern: "^[\\w.-]+@[\\w.-]+\\.[a-z]{2,}$"
+  entity.financial.credit_score:
+    rule: not_null

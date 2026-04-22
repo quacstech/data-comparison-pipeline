@@ -1,0 +1,159 @@
+{
+  "entity": {
+    "id": "ENT-2023-00561204",
+    "reference_number": "REF-DE-20230722-00561204",
+    "created_at": "2023-07-22T08:45:03.000Z",
+    "status": "active",
+    "personal": {
+      "full_name": "Friedrich Maximilian von Braunschweig-Lüneburg",
+      "date_of_birth": "1971-11-30",
+      "nationality": "German",
+      "contact": {
+        "email": "f.vonbraunschweig@kontinental-vermoegensverwaltung.de",
+        "phone": "+49 170 8823 4451",
+        "address": {
+          "street": "Prinzregentenstraße 18",
+          "city": "Munich",
+          "postcode": "80538",
+          "country": "Germany"
+        }
+      },
+      "family": {
+        "marital_status": "married",
+        "dependants_count": 4,
+        "dependants": [
+          {
+            "name": "Hildegard Elisabeth von Braunschweig-Lüneburg",
+            "date_of_birth": "1973-04-17",
+            "relationship": "spouse"
+          },
+          {
+            "name": "Leopold Heinrich von Braunschweig-Lüneburg",
+            "date_of_birth": "2000-08-12",
+            "relationship": "son"
+          },
+          {
+            "name": "Mathilde Franziska von Braunschweig-Lüneburg",
+            "date_of_birth": "2003-01-29",
+            "relationship": "daughter"
+          },
+          {
+            "name": "Konrad Wilhelm von Braunschweig-Lüneburg",
+            "date_of_birth": "2006-10-05",
+            "relationship": "son"
+          }
+        ]
+      },
+      "employment": {
+        "employer_name": "Kontinental Vermögensverwaltung GmbH & Co. KG",
+        "position": "Geschäftsführender Gesellschafter — Wealth and Asset Management",
+        "start_date": "2001-04-01",
+        "employment_type": "director"
+      }
+    },
+    "financial": {
+      "credit_score": 841,
+      "risk_rating": "low",
+      "annual_income": 520000,
+      "currency": "EUR",
+      "accounts": [
+        {
+          "account_id": "ACC-00003-DE",
+          "type": "current",
+          "balance": 89200.00,
+          "opened_date": "1998-03-11",
+          "status": "active"
+        },
+        {
+          "account_id": "ACC-00007-DE",
+          "type": "savings",
+          "balance": 740000.00,
+          "opened_date": "2001-06-30",
+          "status": "active"
+        },
+        {
+          "account_id": "ACC-00012-DE",
+          "type": "investment",
+          "balance": 3200000.00,
+          "opened_date": "2005-09-14",
+          "status": "active"
+        },
+        {
+          "account_id": "ACC-00021-DE",
+          "type": "investment",
+          "balance": 1875000.00,
+          "opened_date": "2012-04-02",
+          "status": "active"
+        },
+        {
+          "account_id": "ACC-00033-DE",
+          "type": "current",
+          "balance": 12400.25,
+          "opened_date": "2018-08-19",
+          "status": "active"
+        }
+      ]
+    },
+    "insurance": {
+      "risk_profile": "standard",
+      "policies": [
+        {
+          "policy_id": "POL-2001-DE-00078",
+          "type": "life",
+          "start_date": "2001-05-01",
+          "end_date": "2041-05-01",
+          "premium": 580.00,
+          "status": "active",
+          "claims": []
+        },
+        {
+          "policy_id": "POL-2005-DE-00193",
+          "type": "home",
+          "start_date": "2005-10-01",
+          "end_date": "2025-10-01",
+          "premium": 320.00,
+          "status": "active",
+          "claims": [
+            {
+              "claim_id": "CLM-2011-00089",
+              "date": "2011-03-22",
+              "amount": 12400.00,
+              "status": "settled"
+            },
+            {
+              "claim_id": "CLM-2018-00447",
+              "date": "2018-07-14",
+              "amount": 3200.00,
+              "status": "settled"
+            }
+          ]
+        },
+        {
+          "policy_id": "POL-2012-DE-00441",
+          "type": "income_protection",
+          "start_date": "2012-04-15",
+          "end_date": "2032-04-15",
+          "premium": 245.00,
+          "status": "active",
+          "claims": []
+        },
+        {
+          "policy_id": "POL-2019-DE-00812",
+          "type": "travel",
+          "start_date": "2019-01-01",
+          "end_date": "2024-12-31",
+          "premium": 89.00,
+          "status": "active",
+          "claims": [
+            {
+              "claim_id": "CLM-2022-01104",
+              "date": "2022-08-03",
+              "amount": 1800.00,
+              "status": "settled"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

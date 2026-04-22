@@ -1,0 +1,194 @@
+{
+  "entity": {
+    "id": "ENT-2023-00892541",
+    "reference_number": "REF-FR-20231105-00892541",
+    "created_at": "2023-11-05T16:34:17.000Z",
+    "status": "active",
+    "personal": {
+      "full_name": "Jean-Baptiste Théodore Villeneuve-Esclapon",
+      "date_of_birth": "1965-08-03",
+      "nationality": "French",
+      "contact": {
+        "email": "jb.villeneuve-esclapon@groupefinanciervilleneuve.fr",
+        "phone": "+33 6 12 84 37 91",
+        "address": {
+          "street": "28 Avenue Montaigne",
+          "city": "Paris",
+          "postcode": "75008",
+          "country": "France"
+        }
+      },
+      "family": {
+        "marital_status": "married",
+        "dependants_count": 2,
+        "dependants": [
+          {
+            "name": "Isabelle Camille Villeneuve-Esclapon",
+            "date_of_birth": "1968-12-09",
+            "relationship": "spouse"
+          },
+          {
+            "name": "Raphaël Antoine Villeneuve-Esclapon",
+            "date_of_birth": "1998-05-27",
+            "relationship": "son"
+          }
+        ]
+      },
+      "employment": {
+        "employer_name": "Groupe Financier Villeneuve & Associés SAS",
+        "position": "Président Directeur Général — Stratégie et Développement International",
+        "start_date": "1995-02-01",
+        "employment_type": "director"
+      }
+    },
+    "financial": {
+      "credit_score": 859,
+      "risk_rating": "low",
+      "annual_income": 890000,
+      "currency": "EUR",
+      "accounts": [
+        {
+          "account_id": "ACC-00008-FR",
+          "type": "current",
+          "balance": 124500.00,
+          "opened_date": "1992-06-15",
+          "status": "active"
+        },
+        {
+          "account_id": "ACC-00014-FR",
+          "type": "savings",
+          "balance": 1100000.00,
+          "opened_date": "1997-09-01",
+          "status": "active"
+        },
+        {
+          "account_id": "ACC-00019-FR",
+          "type": "investment",
+          "balance": 4750000.00,
+          "opened_date": "2002-03-20",
+          "status": "active"
+        },
+        {
+          "account_id": "ACC-00028-FR",
+          "type": "investment",
+          "balance": 2100000.00,
+          "opened_date": "2009-11-11",
+          "status": "active"
+        },
+        {
+          "account_id": "ACC-00041-FR",
+          "type": "current",
+          "balance": 34800.00,
+          "opened_date": "2014-07-04",
+          "status": "active"
+        },
+        {
+          "account_id": "ACC-00057-FR",
+          "type": "savings",
+          "balance": 285000.00,
+          "opened_date": "2020-01-15",
+          "status": "active"
+        }
+      ],
+      "loans": [
+        {
+          "loan_id": "LN-2002-000891",
+          "type": "mortgage",
+          "amount": 3200000,
+          "start_date": "2002-04-01",
+          "end_date": "2032-04-01",
+          "status": "active"
+        }
+      ]
+    },
+    "insurance": {
+      "risk_profile": "standard",
+      "policies": [
+        {
+          "policy_id": "POL-1995-FR-00011",
+          "type": "life",
+          "start_date": "1995-03-01",
+          "end_date": "2035-03-01",
+          "premium": 920.00,
+          "status": "active",
+          "claims": []
+        },
+        {
+          "policy_id": "POL-2002-FR-00147",
+          "type": "home",
+          "start_date": "2002-04-15",
+          "end_date": "2027-04-15",
+          "premium": 480.00,
+          "status": "active",
+          "claims": [
+            {
+              "claim_id": "CLM-2008-00034",
+              "date": "2008-01-14",
+              "amount": 28000.00,
+              "status": "settled"
+            },
+            {
+              "claim_id": "CLM-2016-00289",
+              "date": "2016-09-22",
+              "amount": 6400.00,
+              "status": "settled"
+            },
+            {
+              "claim_id": "CLM-2024-00891",
+              "date": "2024-02-11",
+              "amount": 4100.00,
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "policy_id": "POL-2009-FR-00388",
+          "type": "income_protection",
+          "start_date": "2009-12-01",
+          "end_date": "2029-12-01",
+          "premium": 310.00,
+          "status": "active",
+          "claims": []
+        },
+        {
+          "policy_id": "POL-2014-FR-00621",
+          "type": "travel",
+          "start_date": "2014-01-01",
+          "end_date": "2024-12-31",
+          "premium": 140.00,
+          "status": "active",
+          "claims": [
+            {
+              "claim_id": "CLM-2017-00512",
+              "date": "2017-07-03",
+              "amount": 2200.00,
+              "status": "settled"
+            }
+          ]
+        },
+        {
+          "policy_id": "POL-2020-FR-00934",
+          "type": "health",
+          "start_date": "2020-06-01",
+          "end_date": "2030-06-01",
+          "premium": 650.00,
+          "status": "active",
+          "claims": [
+            {
+              "claim_id": "CLM-2021-00788",
+              "date": "2021-04-18",
+              "amount": 3800.00,
+              "status": "settled"
+            },
+            {
+              "claim_id": "CLM-2023-02104",
+              "date": "2023-12-05",
+              "amount": 1450.00,
+              "status": "settled"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

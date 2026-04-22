@@ -1,0 +1,108 @@
+{
+  "entity": {
+    "id": "ENT-2024-00334719",
+    "reference_number": "REF-PL-20240229-00334719",
+    "created_at": "2024-02-29T11:02:58.000Z",
+    "status": "under_review",
+    "personal": {
+      "full_name": "Aleksandra Wiktoria Kowalczyk-Wiśniewska",
+      "date_of_birth": "1990-05-08",
+      "nationality": "Polish",
+      "contact": {
+        "email": "a.kowalczyk-wisniewska@warszawskie-centrum-technologii.pl",
+        "phone": "+48 604 771 238",
+        "address": {
+          "street": "ul. Nowy Świat 42 m. 7",
+          "city": "Warsaw",
+          "postcode": "00-363",
+          "country": "Poland"
+        }
+      },
+      "family": {
+        "marital_status": "single",
+        "dependants_count": 0,
+        "dependants": []
+      },
+      "employment": {
+        "employer_name": "Warszawskie Centrum Technologii i Innowacji S.A.",
+        "position": "Chief Technology Officer and Head of Product Engineering",
+        "start_date": "2020-01-15",
+        "employment_type": "permanent"
+      }
+    },
+    "financial": {
+      "credit_score": 694,
+      "risk_rating": "medium",
+      "annual_income": 145000,
+      "currency": "PLN",
+      "accounts": [
+        {
+          "account_id": "ACC-00005-PL",
+          "type": "current",
+          "balance": 18920.00,
+          "opened_date": "2011-09-01",
+          "status": "active"
+        },
+        {
+          "account_id": "ACC-00013-PL",
+          "type": "savings",
+          "balance": 42000.00,
+          "opened_date": "2017-03-15",
+          "status": "active"
+        },
+        {
+          "account_id": "ACC-00024-PL",
+          "type": "current",
+          "balance": 3400.00,
+          "opened_date": "2022-11-20",
+          "status": "active"
+        }
+      ],
+      "loans": [
+        {
+          "loan_id": "LN-2022-031847",
+          "type": "personal",
+          "amount": 80000,
+          "start_date": "2022-03-01",
+          "end_date": "2027-03-01",
+          "status": "active"
+        }
+      ]
+    },
+    "insurance": {
+      "risk_profile": "elevated",
+      "policies": [
+        {
+          "policy_id": "POL-2018-PL-00334",
+          "type": "life",
+          "start_date": "2018-06-01",
+          "end_date": "2048-06-01",
+          "premium": 95.00,
+          "status": "active",
+          "claims": []
+        },
+        {
+          "policy_id": "POL-2022-PL-00712",
+          "type": "income_protection",
+          "start_date": "2022-03-15",
+          "end_date": "2032-03-15",
+          "premium": 72.00,
+          "status": "active",
+          "claims": [
+            {
+              "claim_id": "CLM-2023-03341",
+              "date": "2023-07-19",
+              "amount": 9200.00,
+              "status": "under_review"
+            }
+          ]
+        }
+      ],
+      "risk_notes": {
+        "flagged_date": "2023-08-01",
+        "reason": "Active income protection claim under review — sustained period off work exceeding 90 days",
+        "reviewed_by": "Underwriting Team — Central Europe Division"
+      }
+    }
+  }
+}

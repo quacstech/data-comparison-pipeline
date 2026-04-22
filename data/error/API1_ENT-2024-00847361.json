@@ -1,0 +1,131 @@
+{
+  "entity": {
+    "id": "ENT-2024-00123847",
+    "reference_number": "REF-IE-20240108-00123847",
+    "created_at": "2024-01-08T14:11:22.000Z",
+    "status": "active",
+    "personal": {
+      "full_name": "Siobhan Margarethe O'Callaghan-Fitzpatrick",
+      "date_of_birth": "1985-02-14",
+      "nationality": "Irish",
+      "contact": {
+        "email": "siobhan.ocallaghan@fitzpatricklegalsolutions.ie",
+        "phone": "+353 87 412 9034",
+        "address": {
+          "street": "12 Merrion Square North",
+          "city": "Dublin",
+          "postcode": "D02 XY45",
+          "country": "Ireland"
+        }
+      },
+      "family": {
+        "marital_status": "divorced",
+        "dependants_count": 2,
+        "dependants": [
+          {
+            "name": "Fionnuala Brigid O'Callaghan",
+            "date_of_birth": "2010-09-03",
+            "relationship": "daughter"
+          },
+          {
+            "name": "Cormac James O'Callaghan",
+            "date_of_birth": "2013-04-21",
+            "relationship": "son"
+          }
+        ]
+      },
+      "employment": {
+        "employer_name": "Fitzpatrick & Associates Legal Solutions LLP",
+        "position": "Senior Partner — Corporate and Commercial Law",
+        "start_date": "2012-03-15",
+        "employment_type": "permanent"
+      }
+    },
+    "financial": {
+      "credit_score": 778,
+      "risk_rating": "low",
+      "annual_income": 195000,
+      "currency": "EUR",
+      "accounts": [
+        {
+          "account_id": "ACC-00002-IE",
+          "type": "current",
+          "balance": 28340.00,
+          "opened_date": "2005-07-19",
+          "status": "active"
+        },
+        {
+          "account_id": "ACC-00006-IE",
+          "type": "savings",
+          "balance": 94500.00,
+          "opened_date": "2010-11-03",
+          "status": "active"
+        },
+        {
+          "account_id": "ACC-00011-IE",
+          "type": "current",
+          "balance": 5120.50,
+          "opened_date": "2016-02-28",
+          "status": "active"
+        }
+      ],
+      "loans": [
+        {
+          "loan_id": "LN-2014-007832",
+          "type": "mortgage",
+          "amount": 620000,
+          "start_date": "2014-05-01",
+          "end_date": "2044-05-01",
+          "status": "active"
+        },
+        {
+          "loan_id": "LN-2021-019204",
+          "type": "personal",
+          "amount": 35000,
+          "start_date": "2021-09-01",
+          "end_date": "2026-09-01",
+          "status": "active"
+        }
+      ]
+    },
+    "insurance": {
+      "risk_profile": "standard",
+      "policies": [
+        {
+          "policy_id": "POL-2008-IE-00044",
+          "type": "life",
+          "start_date": "2008-06-01",
+          "end_date": "2038-06-01",
+          "premium": 210.00,
+          "status": "active",
+          "claims": []
+        },
+        {
+          "policy_id": "POL-2014-IE-00201",
+          "type": "home",
+          "start_date": "2014-05-15",
+          "end_date": "2025-05-15",
+          "premium": 134.00,
+          "status": "active",
+          "claims": [
+            {
+              "claim_id": "CLM-2019-00312",
+              "date": "2019-02-08",
+              "amount": 3400.00,
+              "status": "settled"
+            }
+          ]
+        },
+        {
+          "policy_id": "POL-2021-IE-00567",
+          "type": "income_protection",
+          "start_date": "2021-10-01",
+          "end_date": "2031-10-01",
+          "premium": 98.50,
+          "status": "active",
+          "claims": []
+        }
+      ]
+    }
+  }
+}

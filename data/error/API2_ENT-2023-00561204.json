@@ -1,0 +1,7 @@
+{
+  "error": true,
+  "entity_id": "ENT-2023-00561204",
+  "api": "API2",
+  "message": "Sample file not found: /Users/em6/Documents/Python_Data_Comparison/data_comparison_pipeline/config/samples/API2_ENT-2023-00561204.json",
+  "timestamp": "2026-04-22T12:44:17.256232Z"
+}
