@@ -2,7 +2,7 @@
   "entity": {
     "id": "ENT-2024-00847361",
     "reference_number": "REF-GB-20240315-00847361",
-    "created_at": "2024-03-15T09:23:41.000Z",
+    "created_at": "",
     "status": "active",
     "personal": {
       "full_name": "Bartholomew Alistair Worthington-Smythe",
@@ -10,7 +10,6 @@
       "nationality": "British",
       "contact": {
         "email": "b.worthington-smythe@meridianfinancialgroup.co.uk",
-        "phone": "+44 7821 334 092",
         "address": {
           "street": "47 Kensington Palace Gardens",
           "city": "London",
@@ -28,22 +27,21 @@
             "relationship": "daughter"
           },
           {
-            "name": "Alistair Edmund Worthington-Smythe",
-            "date_of_birth": "2008-11-02",
-            "relationship": "son"
-          },
-          {
             "name": "Cordelia Rose Worthington-Smythe",
             "date_of_birth": "2012-06-19",
             "relationship": "daughter"
+          },
+          {
+            "name": "Alistair Edmund Worthington-Smythe",
+            "date_of_birth": "2008-11-02",
+            "relationship": "son"
           }
         ]
       },
       "employment": {
-        "employer_name": "Meridian Financial Group International Ltd",
-        "position": "Head of Institutional Risk and Compliance",
-        "start_date": "2015-09-01",
-        "employment_type": "permanent"
+        "employer_name": "Meridian FINANCIAL Group International Ltd.",
+        "position": "Head and Board Member of Risk and Compliance",
+        "start_date": "2015-09-01"
       }
     },
     "financial": {
@@ -54,9 +52,22 @@
       "accounts": [
         {
           "account_id": "ACC-00001-GB",
-          "type": "current",
           "balance": 47823.50,
           "opened_date": "2003-04-10",
+          "status": "active"
+        },
+        {
+          "account_id": "ACC-00004-GB",
+          "type": "savings",
+          "balance": 312450.00,
+          "opened_date": "2008-01-22",
+          "status": "active"
+        },
+        {
+          "account_id": "ACC-00009-GB",
+          "type": "investment",
+          "balance": 1250000.00,
+          "opened_date": "2015-11-05",
           "status": "active"
         },
         {
@@ -111,14 +122,7 @@
           "end_date": "2035-09-15",
           "premium": 185.50,
           "status": "active",
-          "claims": [
-            {
-              "claim_id": "CLM-2020-00741",
-              "date": "2020-04-12",
-              "amount": 4200.00,
-              "status": "settled"
-            }
-          ]
+          "claims": []
         },
         {
           "policy_id": "POL-2018-GB-00654",

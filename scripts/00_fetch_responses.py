@@ -19,7 +19,7 @@ import shutil
 import argparse
 import urllib.request
 import urllib.error
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 
 # ── Paths ──────────────────────────────────────────────────────────────────────
@@ -116,7 +116,7 @@ def error_payload(entity_id: str, api: str, message: str) -> dict:
         "entity_id": entity_id,
         "api": api,
         "message": message,
-        "timestamp": datetime.utcnow().isoformat() + "Z"
+        "timestamp": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
     }
 
 
